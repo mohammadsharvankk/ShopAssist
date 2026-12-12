@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.pytest_cache/
+# The index is rebuilt with build_index.py; it is uploaded to the Hugging Face Space separately.
+artifacts/
